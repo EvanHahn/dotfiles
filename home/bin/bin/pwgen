@@ -27,7 +27,7 @@ def main():
         "--alphabet",
         "-a",
         default=DEFAULT_ALPHABET,
-        help=(f"Alphabet or {"|".join(PREDEFINED_ALPHABETS.keys())}"),
+        help=(f"Alphabet or {'|'.join(PREDEFINED_ALPHABETS.keys())}"),
     )
     args = parser.parse_args()
 
