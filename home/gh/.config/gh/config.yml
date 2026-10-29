@@ -1,4 +1,6 @@
 version: "1"
+prefer_editor_prompt: true
+telemetry: false
 aliases:
   when-ready: '!gh pr checks --interval 30 --fail-fast --watch "$1"'
   squash-merge-when-ready: '!gh-squash-merge-when-ready "$1"'
