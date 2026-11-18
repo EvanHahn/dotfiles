@@ -2601,9 +2601,7 @@ if exists(':Plug')
 		" sometimes I want something custom. See `g:ale_linters`.
 		let g:ale_fixers = {
 					\'go': ['gofmt'],
-					\'javascript': ['deno'],
 					\'python': ['black'],
-					\'typescript': ['deno'],
 					\}
 
 		" Don't auto-fix on save.
@@ -2635,9 +2633,7 @@ if exists(':Plug')
 		" Set up ALE linters. Typically, I want to use the defaults, but
 		" sometimes I want something custom. See `g:ale_fixers`.
 		let g:ale_linters = {
-					\'javascript': ['deno'],
 					\'python': ['pylint', 'pyright'],
-					\'typescript': ['deno'],
 					\}
 
 		" Enable whatever linters ALE knows about, not just the ones I
