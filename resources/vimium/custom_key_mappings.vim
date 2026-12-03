@@ -19,3 +19,6 @@ map yy copyCurrentUrl
 map dd removeTab
 
 map v enterVisualMode
+
+map < goPrevious
+map > goNext
