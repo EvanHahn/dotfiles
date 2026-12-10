@@ -1138,8 +1138,10 @@ set iskeyword=@,48-57,_,192-255
 
 " These characters are always displayed directly on the screen. The option
 " only affects code points between 0 to 31 and 127 to 255, inclusive. See
-" `display`'s `uhex` option.
-set isprint=161-255
+" `display`'s `uhex` option. Deprecated in newer versions of Neovim.
+if exists('+isprint')
+	set isprint=161-255
+endif
 
 " Insert just one space after a join.
 set nojoinspaces
