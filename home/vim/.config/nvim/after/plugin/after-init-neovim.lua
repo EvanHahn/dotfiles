@@ -112,9 +112,8 @@ watch_theme_file()
 --
 ------------------------------------------------------------------------------
 
-vim.api.nvim_create_autocmd('TextYankPost', {
-  desc = 'highlight yanked text',
+vim.api.nvim_create_autocmd({'TextYankPost', 'TextPutPost'}, {
   callback = function()
-    vim.highlight.on_yank({ timeout = 300 })
+    vim.hl.hl_op({ higroup = 'Visual', timeout = 300 })
   end,
 })
