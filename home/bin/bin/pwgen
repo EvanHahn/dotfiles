@@ -3,7 +3,7 @@ import argparse
 import secrets
 import string
 
-DEFAULT_ALPHABET = string.ascii_uppercase + string.digits + "!@#$%^&*()-_=+[]{};:,.<>"
+DEFAULT_ALPHABET = string.ascii_letters + string.digits + "!@#$%^&*()-_=+[]{};:,.<>"
 PREDEFINED_ALPHABETS = {
     "alpha": string.ascii_letters,
     "numeric": string.digits,
